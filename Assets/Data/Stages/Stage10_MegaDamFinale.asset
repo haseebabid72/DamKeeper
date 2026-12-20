@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db1b59a015296ab468ee1fe78e5c9d21, type: 3}
+  m_Name: Stage10_MegaDamFinale
+  m_EditorClassIdentifier: Assembly-CSharp::DamKeeper.Data.StageConfigSO
+  stageNumber: 10
+  stageName: Mega Dam Finale (Boss)
+  stageSubtitle: 'FINAL BOSS: Debris Logs + Drought + Night Shift + Mega Flood!'
+  targetCoins: 125000
+  clearBonusCoins: 25000
+  timeLimitSeconds: 450
+  stageUpgradeCostScale: 18
+  starTargetSeconds: 350
+  maxIdleSecondsForThreeStars: 15
+  requireZeroDamageForThreeStars: 1
+  requireReservoirNeverEmptyForThreeStars: 0
+  baseSourceFlow: 13
+  allowFloodDamage: 1
+  forecastHorizonSeconds: 15
+  weatherTimeline:
+  - label: Dry Spell
+    phaseType: 2
+    startTimeSeconds: 22
+    durationSeconds: 16
+    flowMultiplier: 0.4
+  - label: MEGA FLOOD
+    phaseType: 3
+    startTimeSeconds: 185
+    durationSeconds: 25
+    flowMultiplier: 1.65
+  hasRainSurge: 0
+  rainSurgeStartSeconds: 35
+  rainSurgeDurationSeconds: 20
+  rainSurgeMultiplier: 1.6
+  hasReservoir: 1
+  baseReservoirCapacity: 70
+  reservoirChargeRate: 4
+  reservoirReleaseRate: 6.5
+  hasDebrisLogs: 1
+  debrisSpawnInterval: 7.5
+  maxActiveDebrisLogs: 3
+  hasNightShift: 1
+  nightShiftStartSeconds: 50
+  nightShiftRealDurationSeconds: 10
+  nightShiftSimMultiplier: 12
+  activeGateCount: 3
+  defaultPrimaryGateSplit: 0.2
+  defaultSecondaryGateSplit: 0.84
+  defaultTertiaryGateSplit: 0.18
+  wheelSlots:
+  - slotLabel: Apex A
+    wheelConfig: {fileID: 11400000, guid: 54217897bc15946419e806ed93cd6eaf, type: 2}
+    unlockCost: 320
+    startEmpty: 1
+  - slotLabel: Apex B
+    wheelConfig: {fileID: 11400000, guid: 54217897bc15946419e806ed93cd6eaf, type: 2}
+    unlockCost: 420
+    startEmpty: 1
+  - slotLabel: Apex C
+    wheelConfig: {fileID: 11400000, guid: 54217897bc15946419e806ed93cd6eaf, type: 2}
+    unlockCost: 520
+    startEmpty: 1
+  - slotLabel: Sawmill D
+    wheelConfig: {fileID: 11400000, guid: 1371fd1c8a3278847b595e85476b6d1c, type: 2}
+    unlockCost: 620
+    startEmpty: 1

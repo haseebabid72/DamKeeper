@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db1b59a015296ab468ee1fe78e5c9d21, type: 3}
+  m_Name: Stage7_TerraceAqueducts
+  m_EditorClassIdentifier: Assembly-CSharp::DamKeeper.Data.StageConfigSO
+  stageNumber: 7
+  stageName: Terrace Aqueducts
+  stageSubtitle: 'TEST: Debris Logs + Rain Surge across 3 gates and 4 aqueduct wheels.'
+  targetCoins: 42000
+  clearBonusCoins: 6000
+  timeLimitSeconds: 300
+  stageUpgradeCostScale: 12
+  starTargetSeconds: 230
+  maxIdleSecondsForThreeStars: 15
+  requireZeroDamageForThreeStars: 1
+  requireReservoirNeverEmptyForThreeStars: 0
+  baseSourceFlow: 11.5
+  allowFloodDamage: 1
+  forecastHorizonSeconds: 25
+  weatherTimeline:
+  - label: Rain Surge
+    phaseType: 1
+    startTimeSeconds: 30
+    durationSeconds: 18
+    flowMultiplier: 1.35
+  - label: Rain Surge
+    phaseType: 1
+    startTimeSeconds: 85
+    durationSeconds: 18
+    flowMultiplier: 1.38
+  hasRainSurge: 0
+  rainSurgeStartSeconds: 35
+  rainSurgeDurationSeconds: 20
+  rainSurgeMultiplier: 1.6
+  hasReservoir: 1
+  baseReservoirCapacity: 55
+  reservoirChargeRate: 3.5
+  reservoirReleaseRate: 5
+  hasDebrisLogs: 1
+  debrisSpawnInterval: 8
+  maxActiveDebrisLogs: 3
+  hasNightShift: 0
+  nightShiftStartSeconds: 45
+  nightShiftRealDurationSeconds: 10
+  nightShiftSimMultiplier: 12
+  activeGateCount: 3
+  defaultPrimaryGateSplit: 0.72
+  defaultSecondaryGateSplit: 0.24
+  defaultTertiaryGateSplit: 0.76
+  wheelSlots:
+  - slotLabel: Terrace A
+    wheelConfig: {fileID: 11400000, guid: 54217897bc15946419e806ed93cd6eaf, type: 2}
+    unlockCost: 180
+    startEmpty: 1
+  - slotLabel: Terrace B
+    wheelConfig: {fileID: 11400000, guid: 3111f68e1a6413745b2ed911ff2aa33d, type: 2}
+    unlockCost: 240
+    startEmpty: 1
+  - slotLabel: Terrace C
+    wheelConfig: {fileID: 11400000, guid: 54217897bc15946419e806ed93cd6eaf, type: 2}
+    unlockCost: 300
+    startEmpty: 1
+  - slotLabel: Sawmill D
+    wheelConfig: {fileID: 11400000, guid: 1371fd1c8a3278847b595e85476b6d1c, type: 2}
+    unlockCost: 360
+    startEmpty: 1

@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db1b59a015296ab468ee1fe78e5c9d21, type: 3}
+  m_Name: Stage8_SiltBasin
+  m_EditorClassIdentifier: Assembly-CSharp::DamKeeper.Data.StageConfigSO
+  stageNumber: 8
+  stageName: Silt Basin
+  stageSubtitle: 'TEST: Twin narrow-range Sawmills + Drought + Debris Logs!'
+  targetCoins: 60000
+  clearBonusCoins: 8500
+  timeLimitSeconds: 320
+  stageUpgradeCostScale: 14
+  starTargetSeconds: 245
+  maxIdleSecondsForThreeStars: 15
+  requireZeroDamageForThreeStars: 1
+  requireReservoirNeverEmptyForThreeStars: 0
+  baseSourceFlow: 12
+  allowFloodDamage: 1
+  forecastHorizonSeconds: 22
+  weatherTimeline:
+  - label: Drought
+    phaseType: 2
+    startTimeSeconds: 35
+    durationSeconds: 20
+    flowMultiplier: 0.38
+  - label: Flash Surge
+    phaseType: 1
+    startTimeSeconds: 95
+    durationSeconds: 18
+    flowMultiplier: 1.4
+  hasRainSurge: 0
+  rainSurgeStartSeconds: 35
+  rainSurgeDurationSeconds: 20
+  rainSurgeMultiplier: 1.6
+  hasReservoir: 1
+  baseReservoirCapacity: 60
+  reservoirChargeRate: 3.5
+  reservoirReleaseRate: 5.5
+  hasDebrisLogs: 1
+  debrisSpawnInterval: 7.5
+  maxActiveDebrisLogs: 3
+  hasNightShift: 0
+  nightShiftStartSeconds: 45
+  nightShiftRealDurationSeconds: 10
+  nightShiftSimMultiplier: 12
+  activeGateCount: 3
+  defaultPrimaryGateSplit: 0.28
+  defaultSecondaryGateSplit: 0.76
+  defaultTertiaryGateSplit: 0.24
+  wheelSlots:
+  - slotLabel: Basin A
+    wheelConfig: {fileID: 11400000, guid: 54217897bc15946419e806ed93cd6eaf, type: 2}
+    unlockCost: 220
+    startEmpty: 1
+  - slotLabel: Basin B
+    wheelConfig: {fileID: 11400000, guid: 1371fd1c8a3278847b595e85476b6d1c, type: 2}
+    unlockCost: 300
+    startEmpty: 1
+  - slotLabel: Basin C
+    wheelConfig: {fileID: 11400000, guid: 54217897bc15946419e806ed93cd6eaf, type: 2}
+    unlockCost: 380
+    startEmpty: 1
+  - slotLabel: Sawmill D
+    wheelConfig: {fileID: 11400000, guid: 1371fd1c8a3278847b595e85476b6d1c, type: 2}
+    unlockCost: 440
+    startEmpty: 1

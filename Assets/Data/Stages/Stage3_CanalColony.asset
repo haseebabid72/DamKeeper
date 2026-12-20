@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db1b59a015296ab468ee1fe78e5c9d21, type: 3}
+  m_Name: Stage3_CanalColony
+  m_EditorClassIdentifier: Assembly-CSharp::DamKeeper.Data.StageConfigSO
+  stageNumber: 3
+  stageName: Canal Colony
+  stageSubtitle: 'TEACH: Store water in the Reservoir before the Drought hits!'
+  targetCoins: 4000
+  clearBonusCoins: 600
+  timeLimitSeconds: 240
+  stageUpgradeCostScale: 3
+  starTargetSeconds: 185
+  maxIdleSecondsForThreeStars: 15
+  requireZeroDamageForThreeStars: 0
+  requireReservoirNeverEmptyForThreeStars: 1
+  baseSourceFlow: 6
+  allowFloodDamage: 0
+  forecastHorizonSeconds: 30
+  weatherTimeline:
+  - label: Drought
+    phaseType: 2
+    startTimeSeconds: 22
+    durationSeconds: 25
+    flowMultiplier: 0.35
+  hasRainSurge: 0
+  rainSurgeStartSeconds: 35
+  rainSurgeDurationSeconds: 20
+  rainSurgeMultiplier: 1.6
+  hasReservoir: 1
+  baseReservoirCapacity: 40
+  reservoirChargeRate: 2.5
+  reservoirReleaseRate: 3.5
+  hasDebrisLogs: 0
+  debrisSpawnInterval: 9
+  maxActiveDebrisLogs: 3
+  hasNightShift: 0
+  nightShiftStartSeconds: 55
+  nightShiftRealDurationSeconds: 10
+  nightShiftSimMultiplier: 12
+  activeGateCount: 1
+  defaultPrimaryGateSplit: 0.14
+  defaultSecondaryGateSplit: 0.5
+  defaultTertiaryGateSplit: 0.5
+  wheelSlots:
+  - slotLabel: Canal A
+    wheelConfig: {fileID: 11400000, guid: 3111f68e1a6413745b2ed911ff2aa33d, type: 2}
+    unlockCost: 40
+    startEmpty: 1
+  - slotLabel: Canal B
+    wheelConfig: {fileID: 11400000, guid: c1036494bfd8dc84ea6e8bb46ac9b4f7, type: 2}
+    unlockCost: 70
+    startEmpty: 1

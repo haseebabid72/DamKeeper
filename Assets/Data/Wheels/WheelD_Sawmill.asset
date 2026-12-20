@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 630ca63d250732d4b8195d0a2673fa91, type: 3}
+  m_Name: WheelD_Sawmill
+  m_EditorClassIdentifier: Assembly-CSharp::DamKeeper.Data.WheelConfigSO
+  wheelName: Sawmill (Narrow)
+  accentColor: {r: 0.72, g: 0.28, b: 0.2, a: 1}
+  baseCoinsPerWaterUnit: 18
+  minFlow: 1.8
+  optimalFlow: 2.6
+  maxSafeFlow: 3.2
+  degreesPerSecondPerFlow: 58
+  damagePercentPerExcessFlowPerSec: 15

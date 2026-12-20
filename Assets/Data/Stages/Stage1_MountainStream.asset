@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db1b59a015296ab468ee1fe78e5c9d21, type: 3}
+  m_Name: Stage1_MountainStream
+  m_EditorClassIdentifier: Assembly-CSharp::DamKeeper.Data.StageConfigSO
+  stageNumber: 1
+  stageName: Mountain Stream
+  stageSubtitle: 'TEACH: Buy wheels & drag the gate slider (~60/40) for peak output.'
+  targetCoins: 500
+  clearBonusCoins: 120
+  timeLimitSeconds: 180
+  stageUpgradeCostScale: 1
+  starTargetSeconds: 130
+  maxIdleSecondsForThreeStars: 15
+  requireZeroDamageForThreeStars: 0
+  requireReservoirNeverEmptyForThreeStars: 0
+  baseSourceFlow: 5
+  allowFloodDamage: 0
+  forecastHorizonSeconds: 30
+  weatherTimeline: []
+  hasRainSurge: 0
+  rainSurgeStartSeconds: 35
+  rainSurgeDurationSeconds: 20
+  rainSurgeMultiplier: 1.6
+  hasReservoir: 0
+  baseReservoirCapacity: 40
+  reservoirChargeRate: 2.5
+  reservoirReleaseRate: 3.5
+  hasDebrisLogs: 0
+  debrisSpawnInterval: 9
+  maxActiveDebrisLogs: 3
+  hasNightShift: 0
+  nightShiftStartSeconds: 55
+  nightShiftRealDurationSeconds: 10
+  nightShiftSimMultiplier: 12
+  activeGateCount: 1
+  defaultPrimaryGateSplit: 0.88
+  defaultSecondaryGateSplit: 0.5
+  defaultTertiaryGateSplit: 0.5
+  wheelSlots:
+  - slotLabel: Wheel A
+    wheelConfig: {fileID: 11400000, guid: b7352e0dbbf744848bb69e8b12124961, type: 2}
+    unlockCost: 10
+    startEmpty: 1
+  - slotLabel: Wheel B
+    wheelConfig: {fileID: 11400000, guid: c1036494bfd8dc84ea6e8bb46ac9b4f7, type: 2}
+    unlockCost: 20
+    startEmpty: 1

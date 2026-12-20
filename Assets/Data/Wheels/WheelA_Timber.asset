@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 630ca63d250732d4b8195d0a2673fa91, type: 3}
+  m_Name: WheelA_Timber
+  m_EditorClassIdentifier: Assembly-CSharp::DamKeeper.Data.WheelConfigSO
+  wheelName: Wheel A (Timber)
+  accentColor: {r: 0.55, g: 0.35, b: 0.17, a: 1}
+  baseCoinsPerWaterUnit: 1
+  minFlow: 0.8
+  optimalFlow: 3
+  maxSafeFlow: 4.5
+  degreesPerSecondPerFlow: 58
+  damagePercentPerExcessFlowPerSec: 12

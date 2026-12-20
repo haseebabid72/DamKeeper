@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db1b59a015296ab468ee1fe78e5c9d21, type: 3}
+  m_Name: Stage6_CedarGorge
+  m_EditorClassIdentifier: Assembly-CSharp::DamKeeper.Data.StageConfigSO
+  stageNumber: 6
+  stageName: Cedar Gorge
+  stageSubtitle: 'TEACH (Rest Beat): Tap drifting Debris Logs before they smash your
+    wheels!'
+  targetCoins: 28000
+  clearBonusCoins: 4200
+  timeLimitSeconds: 260
+  stageUpgradeCostScale: 10
+  starTargetSeconds: 185
+  maxIdleSecondsForThreeStars: 15
+  requireZeroDamageForThreeStars: 1
+  requireReservoirNeverEmptyForThreeStars: 0
+  baseSourceFlow: 8
+  allowFloodDamage: 1
+  forecastHorizonSeconds: 30
+  weatherTimeline: []
+  hasRainSurge: 0
+  rainSurgeStartSeconds: 35
+  rainSurgeDurationSeconds: 20
+  rainSurgeMultiplier: 1.6
+  hasReservoir: 1
+  baseReservoirCapacity: 50
+  reservoirChargeRate: 3
+  reservoirReleaseRate: 4.5
+  hasDebrisLogs: 1
+  debrisSpawnInterval: 9
+  maxActiveDebrisLogs: 2
+  hasNightShift: 0
+  nightShiftStartSeconds: 45
+  nightShiftRealDurationSeconds: 10
+  nightShiftSimMultiplier: 12
+  activeGateCount: 1
+  defaultPrimaryGateSplit: 0.78
+  defaultSecondaryGateSplit: 0.5
+  defaultTertiaryGateSplit: 0.5
+  wheelSlots:
+  - slotLabel: Gorge A
+    wheelConfig: {fileID: 11400000, guid: 54217897bc15946419e806ed93cd6eaf, type: 2}
+    unlockCost: 140
+    startEmpty: 1
+  - slotLabel: Gorge B
+    wheelConfig: {fileID: 11400000, guid: 54217897bc15946419e806ed93cd6eaf, type: 2}
+    unlockCost: 200
+    startEmpty: 1
